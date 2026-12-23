@@ -1,6 +1,6 @@
 {
   "name": "@digifi/jexl",
-  "version": "1.1.19",
+  "version": "1.1.20",
   "description": "Javascript Expression Language: Powerful context-based expression parser and evaluator",
   "main": "dist/index.js",
   "files": [
@@ -103,6 +103,6 @@
     ]
   },
   "dependencies": {
-    "@babel/runtime": "^7.10.2"
+    "@babel/runtime": "^7.29.16"
   }
 }
